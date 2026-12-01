@@ -358,19 +358,6 @@ clear
 <img width="175" height="23" alt="Screenshot 2026-12-01 201254" src="https://github.com/user-attachments/assets/c66f286e-91ca-48f5-ac8e-711359feb598" />
 
 
-### 28. `mail` Command
-
-The `mail` command is used to send emails from the command line.
-
-**Syntax:**
-```bash
-mail
-```
-
-**Output:**
-<img width="598" height="177" alt="Screenshot 2026-12-01 201310" src="https://github.com/user-attachments/assets/4e5b4cea-131d-4cc1-9e2a-e0662ef71b4c" />
-
-
 ### 29. `df` Command
 
 The `df` command displays the disk space usage of file systems.
